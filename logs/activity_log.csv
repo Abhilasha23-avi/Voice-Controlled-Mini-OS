@@ -1,0 +1,97 @@
+Timestamp,Command,Action,Result
+2025-10-11 20:02:36,shutdown mini os,shutdown,Shutting down Mini OS...
+2025-10-11 20:24:16,create file demo txt,create_file,File 'demo txt' created successfully.
+2025-10-11 20:24:49,shutdown mini os,shutdown,Shutting down Mini OS...
+2025-10-11 20:27:35,open file,open_file,File 'file' does not exist.
+2025-10-11 20:27:45,open file demo txt,open_file,Opening 'demo txt'...
+2025-10-11 20:52:09,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-11 20:52:30,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-11 20:52:56,shutdown mini o,unknown,Command not recognized.
+2025-10-11 20:53:06,shut down mini os,unknown,Command not recognized.
+2025-10-11 20:53:15,shut down mini o,unknown,Command not recognized.
+2025-10-11 20:53:23,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-11 20:55:38,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-11 20:55:48,calculator,unknown,Command not recognized.
+2025-10-11 20:55:57,start calculator,start_calculator,Calculator started.
+2025-10-11 20:56:06,close calculator,unknown,Command not recognized.
+2025-10-11 20:56:24,get time,unknown,Command not recognized.
+2025-10-11 20:57:12,shutdown mini os,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-12 12:47:30,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-12 12:47:52,create file demo txt,create_file,File 'demo txt' created successfully.
+2025-10-12 12:48:03,delete file demo txt,delete_file,File 'demo txt' deleted successfully.
+2025-10-12 12:48:13,start calculator,start_calculator,Calculator started.
+2025-10-12 12:48:35,bye,unknown,Command not recognized.
+2025-10-12 12:48:44,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-12 13:23:00,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-12 13:23:22,calculator,unknown,Command not recognized.
+2025-10-12 13:23:33,calculator,unknown,Command not recognized.
+2025-10-12 13:23:46,start calculator,start_calculator,Calculator started.
+2025-10-12 13:24:14,what's the time,unknown,Command not recognized.
+2025-10-12 13:25:11,time is it,unknown,Command not recognized.
+2025-10-12 13:25:30,what time is it,get_time,The current time is 13:25:24.
+2025-10-12 13:27:15,create file notes txt,create_file,File 'notes txt' created successfully.
+2025-10-12 13:27:51,filenet txt,unknown,Command not recognized.
+2025-10-12 13:28:12,file notes txt,unknown,Command not recognized.
+2025-10-12 13:28:27,file notes txt,unknown,Command not recognized.
+2025-10-12 13:28:41,file notes.co,unknown,Command not recognized.
+2025-10-12 13:28:56,file notes,unknown,Command not recognized.
+2025-10-12 13:29:21,art notepad,unknown,Command not recognized.
+2025-10-12 13:29:34,start notepad,start_notepad,Notepad started.
+2025-10-12 13:30:09,list files,list_dir,"Files in workspace:
+moved_demo.txt
+notes txt"
+2025-10-12 21:47:34,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-12 21:47:43,start calculator,start_calculator,Calculator started.
+2025-10-12 21:48:28,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-12 21:48:40,start calculator,start_calculator,Calculator started.
+2025-10-12 21:48:53,period file demo txt,unknown,Command not recognized.
+2025-10-12 21:49:04,create file demo txt,create_file,File 'demo txt' created successfully.
+2025-10-12 21:49:25,pagal,unknown,Command not recognized.
+2025-10-12 21:49:49,delete file demo txt,delete_file,File 'demo txt' deleted successfully.
+2025-10-12 21:49:58,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-13 21:34:20,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-13 21:34:31,create file demo,create_file,File 'demo' created successfully.
+2025-10-13 21:34:41,start calculator,start_calculator,Calculator started.
+2025-10-13 21:34:50,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-14 16:30:50,bihari logon ke liye sorry,unknown,Command not recognized.
+2025-10-14 16:31:16,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-14 20:18:16,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-14 20:18:36,start calculator,start_calculator,Calculator started.
+2025-10-14 20:19:06,shutdown,unknown,Command not recognized.
+2025-10-14 20:19:16,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-14 20:22:59,create file demo tx,create_file,File 'demo tx' created successfully.
+2025-10-14 20:23:20,delete file demo tx,delete_file,File 'demo tx' deleted successfully.
+2025-10-14 20:24:04,what time is it,get_time,The current time is 20:23:58.
+2025-10-14 23:12:41,hello,greet,Hello Abhilasha! How can I help you?
+2025-10-14 23:12:51,open notepad,start_notepad,Notepad started.
+2025-10-14 23:13:01,close,unknown,Command not recognized.
+2025-10-14 23:13:09,close notepad,close_notepad,Command not recognized.
+2025-10-14 23:13:28,top,unknown,Command not recognized.
+2025-10-14 23:13:38,goodbye,shutdown,Shutting down Mini OS. Goodbye!
+2025-10-14 23:19:02,stop,stop_listening,Voice recognition stopped temporarily.
+2025-10-14 23:19:23,store processes,unknown, Command not recognized. Please try again.
+2025-10-14 23:19:32,best file,unknown, Command not recognized. Please try again.
+2025-10-14 23:24:53,open youtube,open_youtube, Opening YouTube.
+2025-10-14 23:25:03,open documents,open_documents, Opening Documents folder.
+2025-10-14 23:25:12,tell me the time,unknown, Command not recognized. Please try again.
+2025-10-14 23:25:22,what time is it,get_time, Current time is 11:25 PM.
+2025-10-14 23:25:31,battery,unknown, Command not recognized. Please try again.
+2025-10-14 23:25:42,check battery,check_battery, Battery is at 45% and not charging.
+2025-10-14 23:26:03,shut down mini os,unknown, Command not recognized. Please try again.
+2025-10-15 08:21:10,hello,greet, Hello! How can I help you today?
+2025-10-15 08:21:25,open notepad,start_notepad, Notepad opened.
+2025-10-15 08:21:54,goodbye goodbye,shutdown, Shutting down Mini OS. Goodbye!
+2025-10-15 10:41:35,hello hello hello hello,greet, Hello! How can I help you today?
+2025-10-15 10:41:48,start calculator,start_calculator, Calculator opened.
+2025-10-15 10:42:11,close calculator,close_calculator, Calculator closed.
+2025-10-15 11:19:16,hello,greet, Hello! How can I help you today?
+2025-10-15 11:19:27,open calculator,start_calculator, Calculator opened.
+2025-10-15 11:19:38,close calculator,close_calculator, Calculator closed.
+2025-10-15 11:19:51,bahar kaise karna hai,unknown, Command not recognized. Please try again.
+2025-10-15 11:20:03,goodbye,shutdown, Shutting down Mini OS. Goodbye!
+2025-10-15 12:23:27,hello hello,greet, Hello! How can I help you today?
+2025-10-15 14:25:01,hello hello,greet, Hello! How can I help you today?
+2025-10-15 14:25:11,open notepad,start_notepad, Notepad opened.
+2025-11-05 20:48:38,hello,greet, Hello! How can I help you today?
+2025-11-05 20:48:48,down mini,unknown, Command not recognized. Please try again.
+2025-11-05 20:48:57,goodbye,shutdown, Shutting down Mini OS. Goodbye!
